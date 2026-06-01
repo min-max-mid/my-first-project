@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo 应用 - FastAPI Demo</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Todo 待办事项管理</h1>
+            <p class="subtitle">FastAPI 前后端分离演示</p>
+        </header>
+
+        <main>
+            <!-- 添加新待办事项的表单 -->
+            <section class="add-todo-section">
+                <h2>添加新待办事项</h2>
+                <form id="todoForm">
+                    <input 
+                        type="text" 
+                        id="todoTitle" 
+                        placeholder="输入待办事项标题..." 
+                        required
+                    >
+                    <input 
+                        type="text" 
+                        id="todoDescription" 
+                        placeholder="输入描述（可选）..."
+                    >
+                    <button type="submit">➕ 添加</button>
+                </form>
+            </section>
+
+            <!-- 待办事项列表 -->
+            <section class="todos-section">
+                <h2>我的待办事项 (<span id="todoCount">0</span>)</h2>
+                <div id="todoList" class="todo-list">
+                    <!-- 待办事项将通过JavaScript动态加载 -->
+                </div>
+                <div id="emptyState" class="empty-state" style="display: none;">
+                    <p>暂无待办事项，添加一个吧！✨</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Powered by FastAPI & Vanilla JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
